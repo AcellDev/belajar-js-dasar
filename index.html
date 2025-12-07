@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cek Ganjil Genap</title>
+</head>
+<body>
+    <h2> Program Cek Bilangan Ganji Genap</h2>
+</body>
+<label for="angka"> Masukan angka:</label>
+<input type="number" id="angka" placeholder="contoh : 1 atau 2">
+<button onclick="CekAngka()"> Cek </button>
+
+<p id="Hasil"></p>
+<script>
+    function CekAngka(){ 
+        let angka = document.getElementById("angka").value;
+
+        if (angka === "") {
+            document.getElementById("Hasil").innerHTML = "Masukin Angkanya le ";
+            return
+        }
+        if (angka % 2 === 0) {
+            document.getElementById("Hasil").innerHTML = " Ini genap cik";
+        } else {
+            document.getElementById("Hasil").innerHTML = " Nah yang ini ganjil bre";
+        }
+
+    }
+</script>
+</html>
